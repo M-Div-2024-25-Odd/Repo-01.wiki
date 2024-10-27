@@ -32,5 +32,11 @@
 |4|	Cutting of wire	scissors|	Blades|	Guillotine|	Grinder|
 |5|	Storage	|rectangular box|	Semicircled Box|	Rectangular box|	Round box|
 
-
-![](C:\Users\Pruthvish K Sali\OneDrive\Pictures\Screenshots\Screenshot (97).png)
+FUNCTION TREE
+|           |WIRE BENDING MACHINE|           |
+|-----------|-------------|------------|
+|PLACING THE WIRE|PROCESSING|INDICATION|
+|WIRE HANDLING|WIRE STRAIGHTNING|ON & OFF|
+|WIRE ALIGHNMENT|WIRE BENDING|PROCESSING|
+|WORE GRIPPING|WIRE CUTTING|COMPLETION|
+|             |            |REFILL|
