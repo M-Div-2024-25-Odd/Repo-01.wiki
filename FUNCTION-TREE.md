@@ -33,4 +33,4 @@
 |5|	Storage	|rectangular box|	Semicircled Box|	Rectangular box|	Round box|
 
 
-
+![](C:\Users\Pruthvish K Sali\OneDrive\Pictures\Screenshots\Screenshot (97).png)
