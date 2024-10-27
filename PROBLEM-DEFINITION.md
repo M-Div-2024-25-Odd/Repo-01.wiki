@@ -42,11 +42,21 @@ Identifying constraints
 |3|product must be completed within 3.5 months|
 |4|budget to build the machine is less then Rs 7000|
      
- PROBLEM DEFINITION 2-The product should be built within 7000 rupees and the weight should not be more than 4kg and the outer body should be built with fibre,it should be capable of working for 3 hours continuously and capable of bending 1 wire at a stretch,it should be capable of bending 3 inch wire and the product should be completed within 3.5 months
+|PROBLEM DEFINITION 2|-The product should be built within 7000 rupees and the weight should not be more than 4kg and the outer body should be built with fibre,it should be capable of working for 3 hours continuously and capable of bending 1 wire at a stretch,it should be capable of bending 3 inch wire and the product should be completed within 3.5 months
 
                                                  
-                                                                                                                                                                                                                                                                              PROBLEM DEFINITION 3-
-   
+Identifying functions
+|sl.no|Functions|
+|-----|---------|
+|1|Bending the wire accurately|
+|2|Notifying monthly updates|
+|3|Contain buttons for operation|
+
+|Problem Definition 3|-The machine must be portable and must also bend the wire accurately. The machine must notify monthly updates and also should contain buttons for operation.
+
+                                                                                                                                                                                                                                                                              
+|PROBLEM DEFINITION|
+Design a semiautomatic wire bending machine which is user friendly to use and contain sensors and with customised outer body with bright colour,it should be a long lasting product and it should be capable of bending all type of wire and the product should be built within 7000 rupees and the weight should not be more than 4kg and the outer body should be built with fibre,it should be capable of working for 3 hours continuously and capable of bending 1 wire at a stretch,it should be capable of bending 3 inch wire and the product should be completed within 3.5 months.The machine must be portable and must also bend the wire accurately. The machine must notify monthly updates and also should contain buttons for operation.
 
 
-The machine must be portable and must also bend the wire accurately. The machine must notify monthly updates and also should contain buttons for operation.
+
