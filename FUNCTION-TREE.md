@@ -31,3 +31,6 @@
 |3|	Bending of wire	|pillar|	Pillars|	Pillars|	Cable bender tool|
 |4|	Cutting of wire	scissors|	Blades|	Guillotine|	Grinder|
 |5|	Storage	|rectangular box|	Semicircled Box|	Rectangular box|	Round box|
+
+
+
