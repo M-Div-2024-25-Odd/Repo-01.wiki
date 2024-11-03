@@ -29,7 +29,7 @@
 |1|	  Placing the wire|	Manually|	Using bot|	Manually|	Manually|
 |2|	Movement of wire|	circular rings	|Circular ring 	|Circular rings|	Circular rings|
 |3|	Bending of wire	|pillar|	Pillars|	Pillars|	Cable bender tool|
-|4|	Cutting of wire	scissors|	Blades|	Guillotine|	Grinder|
+|4|	Cutting of wire	scissors|	Blades|	Guillotine|	Guillotine|
 |5|	Storage	|rectangular box|	Semicircled Box|	Rectangular box|	Round box|
 
 FUNCTION TREE
