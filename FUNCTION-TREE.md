@@ -12,6 +12,15 @@
 |10|	|	to reduce the diameter accoringly|
 |11|	|	end product is 2d|
 
+FUNCTION TREE
+|           |WIRE BENDING MACHINE|           |
+|-----------|-------------|------------|
+|PLACING THE WIRE|PROCESSING|INDICATION|
+|WIRE HANDLING|WIRE STRAIGHTNING|ON & OFF|
+|WIRE ALIGHNMENT|WIRE BENDING|PROCESSING|
+|WIRE GRIPPING|WIRE CUTTING|COMPLETION|
+|             |            |REFILL|
+
 
 |Activity - 3 : Morphological Chart|					
 |Serial No.|	Subfunctions|	Means 1|	Means 2|	Means 3|	Means 4|
@@ -32,11 +41,4 @@
 |4|	Cutting of wire	scissors|	Blades|	Guillotine|	Guillotine|
 |5|	Storage	|rectangular box|	Semicircled Box|	Rectangular box|	Round box|
 
-FUNCTION TREE
-|           |WIRE BENDING MACHINE|           |
-|-----------|-------------|------------|
-|PLACING THE WIRE|PROCESSING|INDICATION|
-|WIRE HANDLING|WIRE STRAIGHTNING|ON & OFF|
-|WIRE ALIGHNMENT|WIRE BENDING|PROCESSING|
-|WORE GRIPPING|WIRE CUTTING|COMPLETION|
-|             |            |REFILL|
+-
