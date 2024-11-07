@@ -13,8 +13,7 @@
 |10|	|	to reduce the diameter accoringly|
 |11|	|	end product is 2d|
 
-FUNCTION TREE
-![function tree](https://github.com/user-attachments/assets/710582f1-2b05-4fd5-87aa-7f84d2725b80)
+# FUNCTION TREE
 
 |           |WIRE BENDING MACHINE|           |
 |-----------|-------------|------------|
