@@ -6,6 +6,7 @@
 |Portability|5|
 |Use of standard parts|6|
 |Cost|6|
+# HELLO
 
 
 |Task 2 : Write Pugh chart for the 4 alternative designs shown in figures|
