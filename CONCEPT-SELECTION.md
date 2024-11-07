@@ -1,4 +1,4 @@
-|Task-1Assingn weights to the objectives|
+# Task-1Assingn weights to the objectives
 |Objectives|Weights|
 |----------|-------|
 |Safety|9|
@@ -6,10 +6,9 @@
 |Portability|5|
 |Use of standard parts|6|
 |Cost|6|
-# HELLO
 
 
-|Task 2 : Write Pugh chart for the 4 alternative designs shown in figures|
+# Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
 
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
@@ -23,8 +22,7 @@
 |total|  |  |19|0|0|  
 
 
-## HELLO2
-|Task 3 : Justification for the scores given|
+# Task 3 : Justification for the scores given
 
 |Design No.| Objectives|Score Allocated|Justification for the scores|
 |----------|-----------|---------------|----------------------------|
