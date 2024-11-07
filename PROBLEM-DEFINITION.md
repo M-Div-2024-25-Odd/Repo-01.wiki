@@ -1,62 +1,53 @@
+# Activity 1
 |slno|Questions|Answers|Objectives|Functions|Constraints|
 |-|---------|-------|----------|---------|-----------|
-|1|what is budget of wire bending machine ?|  	7000|   |   |yes|
-|2|timeline given to complete ?|	3.5 months|   |    |yes|
-|3|	How much it must weigh ?|	4 kg|    |   |	yes|
-|4|	Do you need sensors ?|	yes|	yes|   |     |		
-|5|	outer body ?|	fibre|   |   |	yes|
-|6|	motor efficiency ?|	3-4 years|     |     |	yes|
-|7|	non stop working hours ?|	3 hrs|     |     |yes|
-|8|maximum wire bending capacity at 1 strech ?|	1|   |   |yes|
-|9|	type of wire used ?	|Iron, copper, alumaniuim|   |   |yes|
-|10|	It is portable ?|	yes	|   |	yes	|    |
-|11|	amount refundable within 6 months if any damage found ?|	yes|    |      |yes|
-|12|	width of wire used ?|	3 inches|	|	|yes|
-|13|	machine colour ?|	Bright colours|	yes|    |      |	
-|14|	wire bending ?|		|	|yes|     |	
-|15|	It is foldable ?|	No|	yes	|   |  |	
-|16|	do you need customized outer body ?|	yes|	yes|   |   |		
-|17|	do you need monthly update to be notified?|yes	|    |	yes	|    |
-|18|	durability?|	Long lasting	|yes|     |    |		
-|19|	Buttons	|yes	|	|yes|  |	
-|20|	Shape that can be bent by the machine?	|all type|	yes|   |   |
+|1| Budget|  	7000|   |   |yes|
+|2|  weight |	4 kg|    |   |	yes|
+|3|	outer body ?|	Acrylic|   |   |	yes|
+|4|	durability?|	Long lasting	|yes|     |    |
+|5|	machine colour ?|	Bright colours|	yes|    |      |
+|6|	wire bending ?|	Yes	|	|yes|     |
+|7|     Dimensions| 2ft*2ft*2ft|       |     | Yes|
+|8|     notifications |yes	|    |	yes	|    |
+|9|    User friendly | Yes| yes|  |  |
+|10|   Movement of wire| yes|  | Yes|   |	
+|11|  Semi automatic |Yes| Yes| |  |		
 
-|PROBLEM DEFINITION|
 
-Identifying clint's odjective
+# Identifying clint's odjective
 |SL.N0|OBJECTIVES|
 |-----|----------|
 |1|Semiautomatic|
-|2|user friendly to use|
-|3|better durability with bright colour|
-|4|Capable of bending all type of wire|
+|2|user friendly |
+|3| Bright colour |
+|4| Durability|
 
-|PROBLEM DEFINITION 1|-Design a semiautomatic wire bending machine which is user friendly to use and contain sensors and with customised outer body with bright colour,it should be a long lasting product and it should be capable of bending all type of wire.    
+|PROBLEM DEFINITION 1|-Design a semiautomatic wire bending machine which is user friendly to use, has bright color and has long lasting durability.  
 
 
-Identifying constraints
+# Identifying constraints
 |sl.no|constraints|
 |-----|-----------|
-|1|weight less then 4kg|
-|2|continuosly working for 3 hours|
-|3|product must be completed within 3.5 months|
-|4|budget to build the machine is less then Rs 7000|
+|1| Budget |
+|2|Weight |
+|3|outer body |
+|4|Dimension |
      
-|PROBLEM DEFINITION 2|-The product should be built within 7000 rupees and the weight should not be more than 4kg and the outer body should be built with fibre,it should be capable of working for 3 hours continuously and capable of bending 1 wire at a stretch,it should be capable of bending 3 inch wire and the product should be completed within 3.5 months
+|PROBLEM DEFINITION 2|-The product is built within 7000 rupees and the weight should not be more than 4kg and the outer body is built with acrylic, dimension must be within or equal to 2ft*2ft*2ft.
 
                                                  
-Identifying functions
+# Identifying functions
 |sl.no|Functions|
 |-----|---------|
-|1|Bending the wire accurately|
-|2|Notifying monthly updates|
-|3|Contain buttons for operation|
+|1|Wire bending|
+|2|Notification|
+|3Movement of wire |
 
-|Problem Definition 3|-The machine must be portable and must also bend the wire accurately. The machine must notify monthly updates and also should contain buttons for operation.
+|Problem Definition 3|- The machine must also bend the wire. The machine contains notification and movement of wire throughout machine.
 
                                                                                                                                                                                                                                                                               
-|PROBLEM DEFINITION|
-Design a semiautomatic wire bending machine which is user friendly to use and contain sensors and with customised outer body with bright colour,it should be a long lasting product and it should be capable of bending all type of wire and the product should be built within 7000 rupees and the weight should not be more than 4kg and the outer body should be built with fibre,it should be capable of working for 3 hours continuously and capable of bending 1 wire at a stretch,it should be capable of bending 3 inch wire and the product should be completed within 3.5 months.The machine must be portable and must also bend the wire accurately. The machine must notify monthly updates and also should contain buttons for operation.
+# PROBLEM DEFINITION
+Design a semiautomatic wire bending machine which is user friendly to use has bright colour ,has better durability. The product is built within 7000 rupees and the weight is not more than 4kg and the outer body is built with acrylic,dimension must be within or equal to 2ft*2ft*2ft .The machine must  also bend the wire . The machine  contains notification and wire moves  throught the machine.
 
 
 
