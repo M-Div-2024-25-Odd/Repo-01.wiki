@@ -1,5 +1,4 @@
 |Task-1Assingn weights to the objectives|
-
 |Objectives|Weights|
 |----------|-------|
 |Safety|9|
