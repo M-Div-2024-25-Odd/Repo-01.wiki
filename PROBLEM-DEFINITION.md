@@ -41,7 +41,7 @@
 |-----|---------|
 |1|Wire bending|
 |2|Notification|
-|3Movement of wire |
+|3|Movement of wire |
 
 |Problem Definition 3|- The machine must also bend the wire. The machine contains notification and movement of wire throughout machine.
 
