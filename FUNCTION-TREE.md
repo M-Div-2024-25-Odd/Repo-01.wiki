@@ -1,3 +1,4 @@
+# ACTIVITY 1
 |TEAM1|	Functions from User Perspective|	Functions from Designer perspective|
 |-----|--------------------------------|-------------------------------------------|
 |1|	Accurate bending of wire	|the wire should be held properly|
@@ -22,7 +23,7 @@ FUNCTION TREE
 |             |            |REFILL|
 
 
-|Activity - 3 : Morphological Chart|					
+# Activity - 3 : Morphological Chart					
 |Serial No.|	Subfunctions|	Means 1|	Means 2|	Means 3|	Means 4|
 |----------|----------------|----------|---------------|---------------|---------------|
 |1|	Placing the wire|	Manually	|Using bot|    |     |		
@@ -32,7 +33,7 @@ FUNCTION TREE
 |5|	Storage	|Rectangular box	|Round box|	Triangular box|	Semicircled box|
 
 
-|CONCEPT DESIGN|			
+# CONCEPT DESIGN			
 |Serial No.|	Subfunctions|	Concept 1	|Concept 2|	Concept 3|	Concept 4|
 |----------|----------------|-------------------|---------|--------------|---------------|
 |1|	  Placing the wire|	Manually|	Using bot|	Manually|	Manually|
