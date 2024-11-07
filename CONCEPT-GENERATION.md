@@ -7,14 +7,9 @@
 |4|  |		Wire bending |
 
 # FUNCTION TREE
+![function tree (1)](https://github.com/user-attachments/assets/163765fa-6a66-4365-a501-9e6929198328)
 
-|           |WIRE BENDING MACHINE|           |
-|-----------|-------------|------------|
-|PLACING THE WIRE|PROCESSING|INDICATION|
-|WIRE HANDLING|WIRE STRAIGHTNING|ON & OFF|
-|WIRE ALIGHNMENT|WIRE BENDING|PROCESSING|
-|WIRE GRIPPING|WIRE CUTTING|COMPLETION|
-|             |            |REFILL|
+
 
 
 # Activity - 3 : Morphological Chart					
