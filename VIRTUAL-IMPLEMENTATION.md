@@ -65,8 +65,7 @@
 
 
 
-## Assembly of the entire subsystem
-
+## ASSEMBLY OF THE ENTIRE SUBSYSTEM
 
 
 
