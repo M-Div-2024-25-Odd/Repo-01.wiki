@@ -36,6 +36,8 @@
 
 # 6.2 CIRCUIT DIAGRAM
 
+## SUBSYSTEMS
+
 
 ****1.DC Motor****
 
@@ -52,6 +54,9 @@
 
 
 # 6.3 FLOW CHART
+
+## SUBSYSTEMS
+
 ****1.DC Motor****
 
 ![DC MOTOR FLOW CHAART](https://github.com/user-attachments/assets/020a8c58-80e9-43d2-adb1-18a171798fb0)
