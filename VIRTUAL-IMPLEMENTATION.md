@@ -74,6 +74,3 @@
 
 
 # 6.4 BILLS OF MATERIALS(BOM)
-|SL NO|PART NAME|PERSON RESPONSIBLE|NAME OF THE MATERIAL|SPECIFICATIONS|QTY|FABRICATION PROCESS IF NEEDED|
-| |1|   |wire bending tool|  |Piyush Sali  | |Nylon rod
-1|   wire bending tool|  Piyush Sali  | Nylon rod
