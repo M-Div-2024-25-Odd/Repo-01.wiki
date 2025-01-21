@@ -19,7 +19,8 @@
 
 **4.wire bending tool**
 
-![Screenshot 2024-12-17 174512](https://github.com/user-attachments/assets/97b99a49-e84d-463f-95fe-dd5de6dcd20b
+
+![Screenshot 2025-01-20 145729](https://github.com/user-attachments/assets/409b46d3-0d21-4614-bc24-e00040b746b8)
 
 ****5.outer body****
 
