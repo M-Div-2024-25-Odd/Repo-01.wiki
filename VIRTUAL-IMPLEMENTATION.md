@@ -22,7 +22,7 @@
 
 ![Screenshot 2025-01-20 145729](https://github.com/user-attachments/assets/409b46d3-0d21-4614-bc24-e00040b746b8)
 
-****5.outer body****
+
 
 
 
@@ -44,15 +44,16 @@
 
 ![dc motor circuit new](https://github.com/user-attachments/assets/336beaeb-01e3-40d2-b38b-d8660e3db247)
 
-****2.Servo Moto****
+****2.Stepper motor****
 
-![servo motor circuit](https://github.com/user-attachments/assets/84865600-d3c9-4bc5-a936-0e0ba74b3ca1)
+
+![Screenshot 2025-01-21 202059](https://github.com/user-attachments/assets/dbadba02-47f2-44fa-bb68-44cda9fa3527)
 
 ## ASSEMBLY OF THE ENTIRE CIRCUIT DIAGRAM
 
-![complete circuit diagram](https://github.com/user-attachments/assets/1dd7f367-980d-4218-acdd-70d35bcd23da)
 
 
+![Screenshot 2025-01-14 133502](https://github.com/user-attachments/assets/1e2cff42-bf58-42ac-a5eb-e526ecfaa55a)
 
 # 6.3 FLOW CHART
 
@@ -73,3 +74,4 @@
 
 
 # 6.4 BILLS OF MATERIALS(BOM)
+
