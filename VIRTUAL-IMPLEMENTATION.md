@@ -76,4 +76,6 @@
 # 6.4 BILLS OF MATERIALS(BOM)
 |SL.NO.|PART NAME|PERSON RESPONSIBLE|NAME OF THE MATERIAL|SPECIFICATION|QTY|FABRICATION(IF REQUIRED)|
 |------|---------|------------------|--------------------|-----------------|------------------------|
+|1.|WIRE BENDING TOOL|PIYUSH SALI|NYLON ROD|25MM*40MM|2|    |
+
 
